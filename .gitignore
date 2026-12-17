@@ -1,0 +1,8 @@
+# Only source files and documentation belong in this repository.
+*
+!/.gitignore
+!/README.md
+!/jarvis_media/
+!/jarvis_media/*.py
+!/tests/
+!/tests/test_*.py
